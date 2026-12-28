@@ -1,0 +1,4 @@
+video,frames,unique_persons,avg_density_pct,max_density_pct,avg_speed_px_s,unique_wrong_way,unique_obstacles
+RSLT1.mp4,529,165,26.0,48.6,51.6,14,0
+RSLT2.mp4,453,144,58.0,74.3,34.5,44,4
+RSLT3.mp4,617,223,58.5,77.1,71.5,40,0
